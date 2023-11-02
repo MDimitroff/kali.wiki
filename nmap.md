@@ -1,6 +1,7 @@
 https://nmap.org/ <br /><br />
-`nmap -vv -oG - 192.168.100.0-255` <br />
+`nmap -vv -oG - 192.168.100.0-255` scan a range in the /24 mask <br /> 
 `nmap -vv scanme.nmap.org` <br />
+`nmap -vv -p- scanme.nmap.org` scanning all ports  <br /> 
 `nmap -A -T4 192.168.100.0-255` <br /><br />
 
 IP info <br />
