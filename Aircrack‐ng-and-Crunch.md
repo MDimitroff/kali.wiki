@@ -14,7 +14,12 @@ Perform monitoring on a specific wireless network <br />
 `airodump-ng -c <channel#> -w <OutputFilename> --bssid <MACAddress> wlan0` <br />
 
 Deauthenticate all host from a particular wireless access point (AP) <br />
-`aireplay-ng -0 0 -a <MACAddress> wlan0` <br />
+`aireplay-ng -0 0 -a <MACAddress> wlan0` <br /> <br />
+
+
+$ airodump-ng <wireless-interface>  <br />
+$ airodump-ng -c <channel> --bssid <mac:address> -w <name-for-new-file> <wireless-interface>  <br />
+$ crunch <options> | aircrack-ng -w <file.cap> - --bssid <mac:address>  <br />
 
 
 
