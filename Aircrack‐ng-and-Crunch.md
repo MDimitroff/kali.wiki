@@ -17,6 +17,7 @@ Deauthenticate all host from a particular wireless access point (AP) <br />
 `aireplay-ng -0 0 -a <MACAddress> wlan0` <br /> <br />
 
 
+https://superuser.com/questions/1376156/aircrack-ng-cant-read-file-or-crunchs-standard-output-fedora <br />
 $ airodump-ng <wireless-interface>  <br />
 $ airodump-ng -c <channel> --bssid <mac:address> -w <name-for-new-file> <wireless-interface>  <br />
 $ crunch <options> | aircrack-ng -w <file.cap> - --bssid <mac:address>  <br />
