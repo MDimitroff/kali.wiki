@@ -22,7 +22,7 @@ $ airodump-ng <wireless-interface>  <br />
 $ airodump-ng -c <channel> --bssid <mac:address> -w <name-for-new-file> <wireless-interface>  <br />
 $ crunch <options> | aircrack-ng -w <file.cap> - --bssid <mac:address>  <br /><br />
 
-## Another method by using a combination of **wifite, crunch and aircrack-ng**
+## wifite, crunch and aircrack-ng
 Capture the handshake of wifi connection with WEP3 encryption <br />
 `wifite --kill` <br /><br />
  The output of the program will generate a folder with name **./hs** Inside this folder there is a file with extention **handshake-{SSID}-{MAC}.cap** Use this file to generate the brute force attack against it.<br /><br />
